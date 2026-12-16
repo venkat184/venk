@@ -14,5 +14,5 @@ jobs:
         with:
           python-version: '3.12'
       - name: Run test
-        run: python -m unittest discover -s main_Github_Actions.py -v
+        run: python -m unittest discover -s . -p main_Github_Actions.py -v
    
