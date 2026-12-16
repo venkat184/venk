@@ -12,4 +12,4 @@ jobs:
         run: echo "GitHub User: ${{ github.actor }}"
 
       - name: Demo Pipeline
-        run: echo "This is a Demo Pipeline"
+        run: 'echo "This is a Demo Pipeline"'
