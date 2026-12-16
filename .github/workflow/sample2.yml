@@ -1,0 +1,15 @@
+# This is simple CI Pipeline
+
+name: sample CI
+on: push
+permissions:
+  contents: read
+env:
+  APP_NAME: sample app
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-process: true
+jobs:
+  sample_ci_pipeline:
+    
+  
