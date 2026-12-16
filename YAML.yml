@@ -1,0 +1,22 @@
+# Mapping key: value
+
+api: version
+
+# list
+
+branches:
+  - main
+  - dev
+  - uat
+# Scalar
+
+name: "fict"
+session: 2
+enable: true
+description: null
+
+
+# multi line
+run: |
+  echo "This is a session2"
+  echo "This is a second line"
