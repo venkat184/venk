@@ -4,5 +4,7 @@ jobs:
   test:
     runs-on: ubuntu-22.04
     steps:
+      - name: Check the user details
+        run: echo "GitHub User: ${{ github.actor }}"
       - name: Demo Pipeline
         run: echo "This is a Demo Pipeline"
